@@ -7,7 +7,7 @@
 Bei Fragen, Fehlermeldungen oder Verbesserungsvorschlägen:
 
 - **GitHub Issues** (bevorzugt): https://github.com/doc-bricks/PDFtoPDFocr/issues
-- **E-Mail**: lukasgeiger@googlemail.com
+- **E-Mail**: kontakt@lukas-geiger-ai.de
 
 ### Häufige Fragen
 
@@ -42,7 +42,7 @@ Siehe `CHANGELOG.md` im Projektverzeichnis.
 For questions, bug reports, or suggestions:
 
 - **GitHub Issues** (preferred): https://github.com/doc-bricks/PDFtoPDFocr/issues
-- **Email**: lukasgeiger@googlemail.com
+- **Email**: kontakt@lukas-geiger-ai.de
 
 ### Frequently Asked Questions
 

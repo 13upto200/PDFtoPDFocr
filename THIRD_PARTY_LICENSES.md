@@ -3,7 +3,7 @@
 **Project:** `PDFtoPDFocr`  
 **Organization:** [doc-bricks](https://github.com/doc-bricks)  
 **Umbrella Ecosystem:** [open-bricks](https://github.com/open-bricks)
-**Author / Maintainer:** doc-bricks Team / Lukas Geiger (`lukas@open-bricks.org`)
+**Author / Maintainer:** doc-bricks Team / Lukas Geiger (`kontakt@lukas-geiger-ai.de`)
 **Inventory snapshot:** 2026-10-01; scope note updated 2026-10-12
 **Scope:** Selected license information recorded for declared dependencies and external tools; not a complete SBOM, legal review, or compliance certification.
 **Attribution & Notice:** See `NOTICE` file in repository root
@@ -85,5 +85,4 @@ The PySide6 license field records package metadata observed on 2026-10-12 for Py
 ## 7. Contact & Security Inquiries
 
 For questions regarding third-party licensing, compliance auditing, or vulnerability disclosures, contact:
-- **Security Team:** `security@open-bricks.org` / `security@ellmos.ai`
-- **Lead Maintainer:** Lukas Geiger (`lukas@open-bricks.org` / `support@lukasgeiger.com`)
+- **Security Team:** `kontakt@lukas-geiger-ai.de`

@@ -1,5 +1,9 @@
 # Sicherheitsrichtlinie / Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Deutsch
 
 ### Umfang und technisches Verhalten
@@ -23,7 +27,7 @@ Gestartete externe Prozesse erben die Berechtigungen des aufrufenden Prozesses. 
 Wenn Sie eine Sicherheitslücke oder ein Datenschutzproblem finden, melden Sie dies bitte vertraulich:
 
 1. **GitHub Private Vulnerability Reporting**: Nutzen Sie das vertrauliche Formular unter [GitHub Security Advisories](https://github.com/doc-bricks/PDFtoPDFocr/security/advisories/new).
-2. **E-Mail**: Schreiben Sie an [security@doc-bricks.org](mailto:security@doc-bricks.org), [security@open-bricks.org](mailto:security@open-bricks.org), [security@ellmos.ai](mailto:security@ellmos.ai), [support@lukasgeiger.com](mailto:support@lukasgeiger.com) oder [lukas@open-bricks.org](mailto:lukas@open-bricks.org) mit dem Betreff [SECURITY] PDFtoPDFocr Vulnerability Report.
+2. **E-Mail**: Schreiben Sie an [kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de) mit dem Betreff [SECURITY] PDFtoPDFocr Vulnerability Report.
 3. **Reaktionsrichtlinie**: Die Maintainer nennen derzeit Zielzeiten von 48 Stunden für eine Eingangsbestätigung und 5 Werktagen für eine erste qualifizierte Triage. Dies beschreibt die Maintainer-Richtlinie, keine zugesicherte Softwarefunktion.
 4. Beschreiben Sie Reproduktionsschritte, betroffene Plattformen und Versionen sowie das mögliche Bedrohungsszenario.
 5. Veröffentlichen Sie technische Details möglichst nicht in öffentlichen Issues, bevor eine Behebung bereitsteht.
@@ -53,7 +57,7 @@ Launched external processes inherit the permissions of the process that starts t
 If you discover a security or privacy issue, please report it confidentially:
 
 1. **GitHub Private Vulnerability Reporting**: Use the confidential form at [GitHub Security Advisories](https://github.com/doc-bricks/PDFtoPDFocr/security/advisories/new).
-2. **Email**: Contact [security@doc-bricks.org](mailto:security@doc-bricks.org), [security@open-bricks.org](mailto:security@open-bricks.org), [security@ellmos.ai](mailto:security@ellmos.ai), [support@lukasgeiger.com](mailto:support@lukasgeiger.com), or [lukas@open-bricks.org](mailto:lukas@open-bricks.org) with the subject [SECURITY] PDFtoPDFocr Vulnerability Report.
+2. **Email**: Contact [kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de) with the subject [SECURITY] PDFtoPDFocr Vulnerability Report.
 3. **Response policy**: Maintainers currently state target times of 48 hours for acknowledging reports and 5 business days for initial qualified triage. This describes maintainer policy, not a software feature.
 4. Include reproduction steps, affected platforms and versions, and the potential threat scenario.
 5. Please avoid publishing technical details in public issues before a fix is available.

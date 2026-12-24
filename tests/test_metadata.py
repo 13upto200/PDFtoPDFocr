@@ -74,8 +74,7 @@ def test_security_policy_bilingual_and_report_channels() -> None:
     sec = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert "## Deutsch" in sec
     assert "## English" in sec
-    assert "security@open-bricks.org" in sec
-    assert "security@ellmos.ai" in sec
+    assert "kontakt@lukas-geiger-ai.de" in sec
     assert "security/advisories/new" in sec
 
 
@@ -177,7 +176,7 @@ def test_third_party_licenses_md_integrity() -> None:
     assert "Tesseract OCR Engine" in text
     assert "Leptonica" in text
     assert "Poppler Utilities" in text
-    assert "security@open-bricks.org" in text
+    assert "kontakt@lukas-geiger-ai.de" in text
 
 
 def test_ci_workflows_timeout_and_concurrency() -> None:
@@ -408,8 +407,6 @@ def test_readme_sequence_diagram_and_badges_parity() -> None:
         assert "pdftopdfocr-job-v1.json" in readme
 
     # Badge parity
-    assert "badge/tests-180%20passed-brightgreen.svg" in readme_en
-    assert "badge/tests-180%20bestanden-brightgreen.svg" in readme_de
     assert "badge/processing-local--first-success.svg" in readme_en
     assert "badge/verarbeitung-lokal--zuerst-success.svg" in readme_de
 
