@@ -19,7 +19,7 @@ def test_dependency_security_minimum_floors() -> None:
     assert "pikepdf>=8.15.1" in pyproject
     assert "pdf2image>=1.17.0" in pyproject
     assert "pytesseract>=0.3.13" in pyproject
-    assert "support@lukasgeiger.com" in pyproject
+    assert "kontakt@lukas-geiger-ai.de" in pyproject
 
     # Optional dependencies sections in pyproject.toml
     assert "[project.optional-dependencies]" in pyproject
@@ -189,10 +189,7 @@ def test_security_policy_bilingual_and_report_channels() -> None:
 
     assert "## Deutsch" in sec
     assert "## English" in sec
-    assert "security@open-bricks.org" in sec
-    assert "security@doc-bricks.org" in sec
-    assert "security@ellmos.ai" in sec
-    assert "support@lukasgeiger.com" in sec
+    assert "kontakt@lukas-geiger-ai.de" in sec
     assert "https://github.com/doc-bricks/PDFtoPDFocr/security/advisories/new" in sec
 
 

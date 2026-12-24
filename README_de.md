@@ -8,7 +8,6 @@
 [![Version 1.1.4](https://img.shields.io/badge/version-1.1.4-blue.svg)](pyproject.toml)
 [![MIT-Lizenz](https://img.shields.io/badge/lizenz-MIT-green.svg)](LICENSE)
 [![Plattformen](https://img.shields.io/badge/plattform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#voraussetzungen--plattformmatrix)
-[![Tests: 180 bestanden](https://img.shields.io/badge/tests-180%20bestanden-brightgreen.svg)](#tests--qualitätsprüfung)
 [![Code-Stil: Ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Lokal-Zuerst](https://img.shields.io/badge/verarbeitung-lokal--zuerst-success.svg)](#lokaler-datenfluss--datenschutz-isolation)
 
